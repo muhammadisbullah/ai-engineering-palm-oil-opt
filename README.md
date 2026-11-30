@@ -1,4 +1,4 @@
-# PalmPOPT — AI-Driven Forecasting for Palm Oil Yield
+# PalmPOPT — AI-Driven Forecasting for Oil Palm Yield
 > An integrated AI Engineering solution that synthesizes meteorological forecasting and field-level agronomic parameters to predict upstream palm oil yields, project downstream biomass valorization output, and dynamically model operational cash flow.
 
 ---
@@ -43,9 +43,9 @@ Existing market approaches are either fragmented (separating weather telemetry f
 ---
 
 ## Project Objectives
-- **O1:** To build a hybrid data ingestion and preprocessing pipeline that captures meteorological forecasts (Rainfall, Temperature via Open-Meteo API), field agronomic parameters (Soil Type, Drainage, Fertilizer/Pesticide inputs), MPOB PDF reports (processed via PaddleOCR and LayoutLM), and real-time IoT hardware telemetry (ESP32 sensors filtered using Isolation Forest)
+- **O1:** To investigate a hybrid data ingestion and preprocessing pipeline that captures meteorological forecasts (Rainfall, Temperature via Open-Meteo API), field agronomic parameters (Soil Type, Drainage, Fertilizer/Pesticide inputs), MPOB PDF reports (processed via PaddleOCR and LayoutLM), and real-time IoT hardware telemetry (ESP32 sensors filtered using Isolation Forest)
 
-- **O2:** To develop supervised and ensemble Machine Learning models (incorporating XGBoost, Random Forest, and Stacking/Voting regressors) optimized with primary milling mass balance formulas to accurately predict upstream FFB yields and downstream biomass conversion fractions (CPO, Kernel, EFB, PKS, and POME), validated using RMSE and MAE metrics.
+- **O2:** To develop supervised and ensemble Machine Learning models optimized with primary milling mass balance formulas to accurately predict upstream FFB yields and downstream biomass conversion fractions (CPO, Kernel, EFB, PKS, and POME), validated using RMSE and MAE metrics.
 
 - **O3:** To construct a techno-economic valuation and SciPy optimization engine integrated into an interactive dashboard and FastAPI backend, dynamically projecting operational cash flows, material OPEX, downstream product allocation, and net economic returns (RM) to assist plantation managers in strategic decision-making.
 
