@@ -4,6 +4,7 @@
 ---
 
 ## Problem Statement
+
 Oil palm smallholders and plantation operators face significant productivity and financial volatility due to
 unpredictable rainfall fluctuations, ambient temperature stress, and suboptimal soil moisture conditions
 (Delgado et al., 2024). In oil palm cultivation, maintaining adequate soil water availability is critical not only
@@ -11,7 +12,6 @@ for Fresh Fruit Bunch (FFB) development and oil extraction potential, but also f
 nutrient uptake from fertilizers and field chemical applications (Delgado et al., 2024; Sham et al., 2024).
 When fertilizers or agrochemicals are applied during excessively dry periods or ahead of heavy rainfall, nutrient absorption is impaired and substantial input losses occur through surface run-off and deep
 percolation, directly reducing fertilizer use efficiency and increasing operational costs (Sham et al., 2024).
-
 
 Despite these agroclimatic dependencies, smallholders largely rely on static, calendar-based schedules rather
 than real-time meteorological triggers to guide field interventions and resource allocation (Kamil et al.,
@@ -22,6 +22,7 @@ brief consideration of residual biomass into an integrated allocation and econom
 decision support system that leverages accessible meteorological feeds (such as Open-Meteo API) to trigger
 timely soil-moisture informed field actions while optimizing FFB extraction allocation and net economic
 returns for smallholders.
+
 ---
 
 ## Proposed Solution
