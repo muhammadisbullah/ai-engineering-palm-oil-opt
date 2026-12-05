@@ -4,15 +4,42 @@
 ---
 
 ## Problem Statement
-Plantation managers and palm oil mill operators face severe financial and operational volatility due to unpredictable meteorological patterns and uncoordinated resource management. Extreme rainfall fluctuations and temperature stress directly alter Fresh Fruit Bunch (FFB) development cycles, yet field management relies heavily on static, experience-based scheduling. Furthermore, there is a lack of integrated decision-support tools that bridge the gap between upstream agricultural yield prediction, downstream biomass valorization potential (EFB, PKS, POME), and dynamic operational cash flow forecasting. AI engineering provides the optimal framework to construct an end-to-end data pipeline and decision support system that unifies real-time weather feeds, soil/chemical parameters, and machine learning models for dynamic yield and financial optimization.
+Oil palm smallholders and plantation operators face significant productivity and financial volatility due to
+unpredictable rainfall fluctuations, ambient temperature stress, and suboptimal soil moisture conditions
+(Delgado et al., 2024). In oil palm cultivation, maintaining adequate soil water availability is critical not only
+for Fresh Fruit Bunch (FFB) development and oil extraction potential, but also for ensuring effective
+nutrient uptake from fertilizers and field chemical applications (Delgado et al., 2024; Sham et al., 2024).
+When fertilizers or agrochemicals are applied during excessively dry periods or ahead of heavy rainfall, nutrient absorption is impaired and substantial input losses occur through surface run-off and deep
+percolation, directly reducing fertilizer use efficiency and increasing operational costs (Sham et al., 2024).
 
+
+Despite these agroclimatic dependencies, smallholders largely rely on static, calendar-based schedules rather
+than real-time meteorological triggers to guide field interventions and resource allocation (Kamil et al.,
+2026). Furthermore, existing workflows rarely link agroclimatic FFB yield forecasts with downstream
+extraction calculations specifically Crude Palm Oil (CPO) and Palm Kernel Oil (PKO) recovery, alongside
+brief consideration of residual biomass into an integrated allocation and economic decision-support model
+(Dominic & Baidurah, 2025; Kamil et al., 2026). Consequently, there is a clear need for a data-driven
+decision support system that leverages accessible meteorological feeds (such as Open-Meteo API) to trigger
+timely soil-moisture informed field actions while optimizing FFB extraction allocation and net economic
+returns for smallholders.
 ---
 
 ## Proposed Solution
-PalmPOPT introduces a hybrid predictive analytics platform that integrates real-time weather API feeds with agronomic field parameters (Rainfall Volume, Ambient Temperature, Soil Type, Drainage Performance, and Fertilizer/Pesticide Classifications). The solution deploys:
-1. **A Data Engineering Pipeline:** Imputing missing weather values, computing rolling 30/90-day precipitation indicators, and normalizing agronomic inputs.
-2. **An AI Predictive Engine:** Leveraging supervised machine learning (XGBoost / Random Forest) to forecast upstream FFB yield (Tons/Ha) and downstream biomass conversion volumes.
-3. **A Techno-Economic Engine:** Translating predicted crop outputs and input material costs into dynamic cash flow projections, gross revenue, and net economic returns (RM) presented through an interactive web dashboard.
+PalmPOPT introduces a hybrid predictive analytics and decision-support platform that integrates weather
+feeds (Rainfall, Temperature, and Weather Conditions such as sunny or overcast/cloudy) with soil moisture
+indicators to generate timely action triggers. By monitoring soil moisture and weather conditions, the
+system alerts smallholders when conditions are suitable or unsuitable for field actions related to nutrient
+and chemical absorption (such as fertilizer and pesticide application), reducing input waste and timing
+uncertainty. The solution deploys:
+1. A Data Engineering & Trigger Pipeline: Processing rainfall, temperature, weather-condition
+indicators (e.g., hot/dry vs. cloudy/wet), and soil moisture data to compute rolling/lagged indicators and
+generate actionable triggers for smallholders.
+2. An AI Predictive & Allocation Engine: Using machine learning models to forecast Fresh Fruit Bunch
+(FFB) yield and extraction-related outputs (CPO and PKO) alongside optimization logic for product/FFB
+allocation, with residual biomass/waste noted only at a high level without detailed calculations.
+3. A Techno-Economic & Decision Dashboard: Translating predicted outputs, allocation decisions, and
+associated costs into cash flow projections, gross revenue, and net economic returns (RM) through an
+interactive web dashboard.
 
 ---
 
@@ -61,9 +88,7 @@ Existing market approaches are either fragmented (separating weather telemetry f
 ## Data Sources
 - **Source 1 (Meteorological Data):** Open-Meteo / Malaysian Meteorological Department API — Historical and 7-day forecast data for daily precipitation (mm) and temperature (°C).
   - *URL:* https://open-meteo.com/
-- **Source 2 (Agronomic & Crop Guidelines):** MPOB Agronomic & Yield Guidelines PDF — Standard conversion factors for FFB yield rates, soil type classifications, and biomass conversion ratios.
-  - *URL:* https://www.mpob.gov.my/
-- **Source 3 (Material & Economic Cost Metrics):** Industry Market Price Reports — Historical price benchmarks for FFB (RM/Ton), fertilizers/pesticides (RM/Kg), and biomass by-products.
+- **Source 2 (Material & Economic Cost Metrics):** Industry Market Price Reports — Historical price benchmarks for FFB (RM/Ton), fertilizers/pesticides (RM/Kg), and biomass by-products.
 
 ---
 
