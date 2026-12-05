@@ -12,7 +12,7 @@ Version: 1.1 (Non-IoT & Refined Scope)
 ---
 
 ## 2. Component Architecture Breakdown
-
+```text
 +-----------------------------------------------------------------------------------+
 |                        [O3] INTERACTIVE DASHBOARD & FASTAPI                       |
 |            [ Streamlit Dashboard UI + FastAPI Backend Service ]                   |
@@ -73,7 +73,8 @@ Version: 1.1 (Non-IoT & Refined Scope)
 | **NFR1** | Low interaction latency for dashboard rendering. | Streamlit UI + FastAPI Backend with optimized Python pipeline |
 | **RAI1 / RAI2** | Extreme weather/trigger anomaly capping & out-of-scope query refusal. | Scope & Safety Control Layer (IQR Outlier Capper & Input Validator) |
 | **NFR4** | Instant update of trigger thresholds, OER/KER ratios & unit price constants. | Decoupled YAML/JSON Configuration File Loader |
-
+...
+```
 ---
 
 ## 4. Architecture Decision Record (ADR)
