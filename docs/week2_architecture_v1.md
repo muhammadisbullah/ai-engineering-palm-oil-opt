@@ -60,7 +60,8 @@ Version: 1.1 (Non-IoT & Refined Scope)
 |                         EVALUATION & MONITORING POINT                             |
 |              [ Tracks Latency (p90), RMSE, MAE, R^2 & Anomaly Alerts ]            |
 +-----------------------------------------------------------------------------------+
-
+...
+```
 ---
 
 ## 3. Architecture Needs Mapping
@@ -73,8 +74,7 @@ Version: 1.1 (Non-IoT & Refined Scope)
 | **NFR1** | Low interaction latency for dashboard rendering. | Streamlit UI + FastAPI Backend with optimized Python pipeline |
 | **RAI1 / RAI2** | Extreme weather/trigger anomaly capping & out-of-scope query refusal. | Scope & Safety Control Layer (IQR Outlier Capper & Input Validator) |
 | **NFR4** | Instant update of trigger thresholds, OER/KER ratios & unit price constants. | Decoupled YAML/JSON Configuration File Loader |
-...
-```
+
 ---
 
 ## 4. Architecture Decision Record (ADR)
