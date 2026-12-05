@@ -30,14 +30,14 @@ Despite these agroclimatic dependencies, smallholders largely rely on static, ca
   * *Key limitation:* Lack grounding in structured agronomic/MPOB datasets, exhibit hallucination risks, and cannot execute reproducible supervised ensemble regression (`RMSE`, `MAE`, `R²`) or constrained numerical optimization (`SciPy`)
 
 ### 4. Engineering Gap / Limitation
-Existing approaches are either fragmented (separating weather/agronomic data from milling mass balance and financial valuation) or reliant on static rules and disconnected tools. There is a technical gap in building a unified **Data Pipeline (`[O1]`) Ensemble ML & Milling Mass Balance (`[O2]`) SciPy Techno-Economic Optimization & Dashboard (`[O3]`)** workflow tailored to non-IoT meteorological, field agronomic, and MPOB data sources
+Existing market approaches are either fragmented—separating weather and field monitoring from financial budgeting—or dependent on static human estimation rather than integrated operational workflows. There is a distinct technical gap in developing a unified Data Pipeline-to-AI-to-Financial Engine that ingests weather API feeds and soil moisture indicators to generate timely fertilizer and pesticide action triggers while predicting Fresh Fruit Bunch (FFB) yields, CPO/PKO extraction allocation, and net economic returns.
 
 ### 5. Initial Project Objectives (2–3)
-* **O1:** To build a hybrid data ingestion and preprocessing pipeline that captures meteorological forecasts (Rainfall, Temperature via Open-Meteo API), field agronomic parameters (Soil Type, Drainage, Fertilizer/Pesticide inputs), MPOB PDF reports (processed via PaddleOCR and LayoutLM), and real-time IoT hardware telemetry (ESP32 sensors filtered using Isolation Forest).
+* **O1:** To identify weather conditions (rainfall, temperature, and weather type such as sunny or overcast) and soil moisture thresholds that trigger timely fertilizer and pesticide application for effective uptake by oil palm smallholders
 
-* **O2:** To develop supervised and ensemble Machine Learning models (incorporating XGBoost, Random Forest, and Stacking/Voting regressors) optimized with primary milling mass balance formulas to accurately predict upstream FFB yields and downstream biomass conversion fractions (CPO, Kernel, EFB, PKS, and POME), validated using RMSE and MAE metrics.
+* **O2:** To analyze the relationship between weather/soil moisture indicators, predicted Fresh Fruit Bunch (FFB) yield, and downstream extraction allocation (CPO and PKO) to support smallholder decision-making.
   
-* **O3:**To construct a techno-economic valuation and SciPy optimization engine integrated into an interactive Streamlit dashboard and FastAPI backend, dynamically projecting operational cash flows, material OPEX, downstream product allocation, and net economic returns (RM) to assist plantation managers in strategic decision-making.
+* **O3:** To propose a decision-support framework and economic allocation model that translates FFB yield and extraction outputs into projected financial returns for smallholders (with residual biomass noted only at a high level).
 
 
 ### 6. Target Users
