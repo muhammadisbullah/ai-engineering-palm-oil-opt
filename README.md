@@ -71,12 +71,17 @@ Existing market approaches are either fragmented (separating weather telemetry f
 ---
 
 ## Project Objectives
-- **O1:** To investigate a hybrid data ingestion and preprocessing pipeline that captures meteorological forecasts (Rainfall, Temperature via Open-Meteo API), field agronomic parameters (Soil Type, Drainage, Fertilizer/Pesticide inputs), MPOB PDF reports (processed via PaddleOCR and LayoutLM), and real-time IoT hardware telemetry (ESP32 sensors filtered using Isolation Forest)
+- **O1:** To identify weather conditions (rainfall, temperature, and weather type such as sunny or overcast)
+and soil moisture thresholds that trigger timely fertilizer and pesticide application for effective
+uptake by oil palm smallholders
 
-- **O2:** To develop supervised and ensemble Machine Learning models optimized with primary milling mass balance formulas to accurately predict upstream FFB yields and downstream biomass conversion fractions (CPO, Kernel, EFB, PKS, and POME), validated using RMSE and MAE metrics.
+- **O2:** To analyze the relationship between weather/soil moisture indicators, predicted Fresh Fruit Bunch
+(FFB) yield, and downstream extraction allocation (CPO and PKO) to support smallholder
+decision-making.
 
-- **O3:** To construct a techno-economic valuation and SciPy optimization engine integrated into an interactive dashboard and FastAPI backend, dynamically projecting operational cash flows, material OPEX, downstream product allocation, and net economic returns (RM) to assist plantation managers in strategic decision-making.
-
+- **O3:** To propose a decision-support framework and economic allocation model that translates FFB yield
+and extraction outputs into projected financial returns for smallholders (with residual biomass
+noted only at a high level).
 ---
 
 ## Target Users
