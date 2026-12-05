@@ -66,7 +66,7 @@ interactive web dashboard.
 ---
 
 ## Engineering Gap / Limitation
-Existing market approaches are either fragmented (separating weather telemetry from financial budgeting), dependent on static human estimation, or ungrounded in combined upstream-downstream agronomic data pipelines. There is a distinct technical gap in developing a unified **Data Pipeline-to-AI-to-Financial Engine** that ingests multi-source parameter streams (weather API + IoT soil/chemical logs) to predict both upstream harvest yields and downstream bio-valorization economics in real time.
+Existing market approaches are either fragmented—separating weather and field monitoring from financial budgeting—or dependent on static human estimation rather than integrated operational workflows. There is a distinct technical gap in developing a unified Data Pipeline-to-AI-to-Financial Engine that ingests weather API feeds and soil moisture indicators to generate timely fertilizer and pesticide action triggers while predicting Fresh Fruit Bunch (FFB) yields, CPO/PKO extraction allocation, and net economic returns.
 
 ---
 
