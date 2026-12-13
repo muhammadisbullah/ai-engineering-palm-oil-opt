@@ -1,0 +1,55 @@
+{
+  "gate": "GO WITH CONDITIONS",
+  "scope": "Non-IoT Open-Meteo weather/soil moisture + MPOB benchmarks via data/processed/prepared_timeseries.csv; no IoT, no agronomic logs, no PII.",
+  "practice_only": false,
+  "candidates": {
+    "Candidate_A_XGBoost": {
+      "model_id": "xgboost.XGBRegressor",
+      "version": "3.4.1",
+      "access_path": "local_python_3.14.5",
+      "eligibility": "PASS",
+      "evidence_ref": "A5-H1-H4-PASS",
+      "features": [
+        "temperature",
+        "precipitation"
+      ],
+      "target": "soil_moisture",
+      "training_rows": 355,
+      "training_seconds": 0.830024,
+      "source_file": "C:\\Users\\Isbullah\\Documents\\ai-engineering-careerfit\\data\\processed\\prepared_timeseries.csv",
+      "manifest_file": "C:\\Users\\Isbullah\\Documents\\ai-engineering-careerfit\\data\\week3_manifest.json"
+    },
+    "Candidate_B_RandomForest": {
+      "model_id": "sklearn.ensemble.RandomForestRegressor",
+      "version": "1.8.0",
+      "access_path": "local_python_3.14.5",
+      "eligibility": "PASS",
+      "evidence_ref": "A5-H1-H4-PASS",
+      "features": [
+        "temperature",
+        "precipitation"
+      ],
+      "target": "soil_moisture",
+      "training_rows": 355,
+      "training_seconds": 0.068303,
+      "source_file": "C:\\Users\\Isbullah\\Documents\\ai-engineering-careerfit\\data\\processed\\prepared_timeseries.csv",
+      "manifest_file": "C:\\Users\\Isbullah\\Documents\\ai-engineering-careerfit\\data\\week3_manifest.json"
+    },
+    "Candidate_C_RidgeBaseline": {
+      "model_id": "sklearn.linear_model.Ridge",
+      "version": "1.8.0",
+      "access_path": "local_python_3.14.5",
+      "eligibility": "PASS",
+      "evidence_ref": "A5-H1-H4-PASS",
+      "features": [
+        "temperature",
+        "precipitation"
+      ],
+      "target": "soil_moisture",
+      "training_rows": 355,
+      "training_seconds": 0.003595,
+      "source_file": "C:\\Users\\Isbullah\\Documents\\ai-engineering-careerfit\\data\\processed\\prepared_timeseries.csv",
+      "manifest_file": "C:\\Users\\Isbullah\\Documents\\ai-engineering-careerfit\\data\\week3_manifest.json"
+    }
+  }
+}

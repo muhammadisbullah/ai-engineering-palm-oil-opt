@@ -1,0 +1,38 @@
+[
+  {
+    "candidate_id": "Candidate_A_XGBoost",
+    "planned": 10,
+    "attempted": 10,
+    "completed": 10,
+    "errors": 0,
+    "scored": 10,
+    "MAE": 0.025851,
+    "RMSE": 0.026899,
+    "median_latency_seconds": 0.000854,
+    "estimated_cost": "RM 0.00 (Local self-hosted CPU; token cost N/A)"
+  },
+  {
+    "candidate_id": "Candidate_B_RandomForest",
+    "planned": 10,
+    "attempted": 10,
+    "completed": 10,
+    "errors": 0,
+    "scored": 10,
+    "MAE": 0.024986,
+    "RMSE": 0.026649,
+    "median_latency_seconds": 0.004733,
+    "estimated_cost": "RM 0.00 (Local self-hosted CPU; token cost N/A)"
+  },
+  {
+    "candidate_id": "Candidate_C_RidgeBaseline",
+    "planned": 10,
+    "attempted": 10,
+    "completed": 10,
+    "errors": 0,
+    "scored": 10,
+    "MAE": 0.032463,
+    "RMSE": 0.037835,
+    "median_latency_seconds": 0.000824,
+    "estimated_cost": "RM 0.00 (Local self-hosted CPU; token cost N/A)"
+  }
+]
