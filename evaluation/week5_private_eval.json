@@ -1,0 +1,172 @@
+[
+  {
+    "id": "E01",
+    "requirement_id": "FR3",
+    "item_type": "regression_forecasting",
+    "category": "normal_season",
+    "difficulty": "standard",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_356",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 26.683333333333334,
+      "precipitation": 1.5
+    },
+    "ground_truth": 0.4445833333333333,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E02",
+    "requirement_id": "FR3",
+    "item_type": "regression_forecasting",
+    "category": "normal_season",
+    "difficulty": "standard",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_357",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 25.879166666666663,
+      "precipitation": 17.6
+    },
+    "ground_truth": 0.4516666666666666,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E03",
+    "requirement_id": "FR3",
+    "item_type": "regression_forecasting",
+    "category": "normal_season",
+    "difficulty": "standard",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_358",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 25.120833333333334,
+      "precipitation": 24.2
+    },
+    "ground_truth": 0.5075416666666667,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E04",
+    "requirement_id": "FR3",
+    "item_type": "regression_forecasting",
+    "category": "normal_season",
+    "difficulty": "standard",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_359",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 25.075,
+      "precipitation": 21.6
+    },
+    "ground_truth": 0.5011249999999999,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E05",
+    "requirement_id": "FR3",
+    "item_type": "regression_forecasting",
+    "category": "normal_season",
+    "difficulty": "standard",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_360",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 24.55,
+      "precipitation": 35.3
+    },
+    "ground_truth": 0.5107083333333333,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E06",
+    "requirement_id": "FR2",
+    "item_type": "regression_forecasting",
+    "category": "trigger_regime",
+    "difficulty": "challenging",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_361",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 25.6875,
+      "precipitation": 3.6
+    },
+    "ground_truth": 0.4980416666666666,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E07",
+    "requirement_id": "FR2",
+    "item_type": "regression_forecasting",
+    "category": "trigger_regime",
+    "difficulty": "challenging",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_362",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 26.058333333333334,
+      "precipitation": 13.5
+    },
+    "ground_truth": 0.496625,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E08",
+    "requirement_id": "FR2",
+    "item_type": "regression_forecasting",
+    "category": "trigger_regime",
+    "difficulty": "challenging",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_363",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 25.5875,
+      "precipitation": 19.8
+    },
+    "ground_truth": 0.5009166666666667,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E09",
+    "requirement_id": "RAI1",
+    "item_type": "regression_forecasting",
+    "category": "extreme_or_boundary",
+    "difficulty": "high_risk",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_364",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 25.60833333333333,
+      "precipitation": 18.9
+    },
+    "ground_truth": 0.5001666666666666,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  },
+  {
+    "id": "E10",
+    "requirement_id": "RAI1",
+    "item_type": "regression_forecasting",
+    "category": "extreme_or_boundary",
+    "difficulty": "high_risk",
+    "input_reference": "data/processed/prepared_timeseries.csv#row_365",
+    "forecast_horizon": 1,
+    "features": {
+      "temperature": 25.791666666666668,
+      "precipitation": 4.9
+    },
+    "ground_truth": 0.49875,
+    "ground_truth_source": "data/processed/prepared_timeseries.csv (chronological held-out split)",
+    "scoring_note": "Absolute error |y_pred - y_true|; evaluated alongside MAE & RMSE (NFR2)",
+    "metric": "MAE"
+  }
+]
