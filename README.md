@@ -113,6 +113,16 @@ noted only at a high level).
 | W2 | Data engineering, SRS & architecture v1.0 | `week2_requirements.md` + Architecture | ✅ |
 | W3 | Data pipeline implementation & EDA | Jupyter Notebooks + Preprocessing Pipeline | ✅ |
 | W4 | Data quality & bias audit | [`week4_data_quality_report.md`](docs/week4_data_quality_report.md) | ⏳ |
+| W5 | Model selection & mini evaluation | [`week5_model_selection_decision_record.md`](docs/week5_model_selection_decision_record.md), [`week5_private_eval.json`](evaluation/week5_private_eval.json), [`week5_evaluation_results.csv`](evaluation/week5_evaluation_results.csv) | ✅ |
 
 - **Week 4 Quality-Gate Decision**: `[PENDING FINAL DECISION: PASS / CONDITIONAL PASS / FAIL]`
 - **Outstanding Actions**: Finalise `docs/week4_data_quality_report.md` with actual Topic 3 metrics, manifest path verification, and quality-gate decision; clean PDF text/table extraction remnants and verify path alignment before Topic 5; export updated PDF for e-learning and commit verified changes to GitHub.
+
+## Topic 5 — Model Selection Decision Record (MSDR)
+
+- **Decision Record (Markdown):** [`docs/week5_model_selection_decision_record.md`](docs/week5_model_selection_decision_record.md) *(PDF exported for e-learning submission)*[cite: 21]
+- **10-Item Evaluation Spec:** [`evaluation/week5_private_eval.json`](evaluation/week5_private_eval.json)[cite: 21]
+- **Evaluation Outputs:** [`evaluation/week5_evaluation_results.csv`](evaluation/week5_evaluation_results.csv) and [`evaluation/week5_summary.json`](evaluation/week5_summary.json)[cite: 21, 28]
+- **Notebook Runner:** [`notebook/week5_model_selection.ipynb`](notebook/week5_model_selection.ipynb)[cite: 21, 58]
+- **Data Provenance:** Built on existing `data/processed/prepared_timeseries.csv`, `data/week3_manifest.json`, and `docs/week4_data_quality_report.md` (Non-IoT scope; no IoT hardware, agronomic management logs, or detailed biomass waste mass balances)[cite: 7, 10, 21, 56, 57].
+- **Next Steps:** Add input/IQR guardrails in Topic 6 and complete full system evaluation in Topic 8[cite: 21, 22].
