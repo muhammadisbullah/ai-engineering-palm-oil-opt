@@ -1,0 +1,23 @@
+[
+  {
+    "id": "v1_baseline",
+    "description": "Baseline regression integration with mandatory input schema/range checks and finite output check",
+    "strict_range_check": true,
+    "flag_boundary_prediction": false,
+    "moisture_review_bounds": null
+  },
+  {
+    "id": "v2_boundary_review",
+    "description": "Adds output boundary check to route unusual/out-of-bounds predicted soil_moisture to REVIEW",
+    "strict_range_check": true,
+    "flag_boundary_prediction": true,
+    "moisture_review_bounds": [0.0, 1.0]
+  },
+  {
+    "id": "v3_strict_operational",
+    "description": "Stricter operational bounds check for downstream PalmPOPT review handling",
+    "strict_range_check": true,
+    "flag_boundary_prediction": true,
+    "moisture_review_bounds": [0.05, 0.95]
+  }
+]
