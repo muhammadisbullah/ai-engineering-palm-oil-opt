@@ -1,0 +1,33 @@
+{
+  "bundle_id": "palmpopt-week6-bundle-v1",
+  "integration_version": "integration-v1.0",
+  "selected_model": "Candidate_B_RandomForest",
+  "selected_config": "v2_boundary_review",
+  "access_path": "local_python_runtime",
+  "data_gate": "GO / GO WITH CONDITIONS (verify Topic 4 status)",
+  "msdr_status": "SELECTED",
+  "approved_scope": "Non-IoT tabular regression (temperature, precipitation -> soil_moisture) on prepared_timeseries.csv",
+  "owner": "Muhammad Isbullah bin Md Hambali",
+  "date": "2026-12-16",
+  "change_reason": "Topic 6 integration, structured output validation, guardrails, and security testing",
+  "configuration_file": "config/integration_configs_v1.json",
+  "configuration_sha256": "<ISI_SHA256_SELEPAS_JANA>",
+  "policy_file": "config/input_policy_v1.json",
+  "policy_sha256": "<ISI_SHA256_SELEPAS_JANA>",
+  "service_file": "src/ai_service.py",
+  "service_sha256": "<ISI_SHA256_SELEPAS_JANA>",
+  "evidence": [
+    "evaluation/week6_configuration_comparison.csv",
+    "evaluation/week6_security_tests.csv",
+    "evaluation/week6_integration_results.csv"
+  ],
+  "project_metadata": {
+    "manifest_ref": "data/week3_manifest.json",
+    "rubric_ref": "Topic 5 evaluation rubric (MAE, RMSE, latency)",
+    "security_spec_ref": "Topic 6 B3 security cases S01-S04",
+    "schema_ref": "palmpopt-regression-output-v1",
+    "guardrail_refs": ["input-guardrail-v1", "output-guardrail-v1"],
+    "runtime_settings": "local Python / scikit-learn",
+    "dependency_refs": ["pandas", "scikit-learn"]
+  }
+}

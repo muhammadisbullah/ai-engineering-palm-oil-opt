@@ -126,3 +126,11 @@ noted only at a high level).
 - **Notebook Runner:** [`notebook/week5_model_selection.ipynb`](notebook/week5_model_selection.ipynb)[cite: 21, 58]
 - **Data Provenance:** Built on existing `data/processed/prepared_timeseries.csv`, `data/week3_manifest.json`, and `docs/week4_data_quality_report.md` (Non-IoT scope; no IoT hardware, agronomic management logs, or detailed biomass waste mass balances)[cite: 7, 10, 21, 56, 57].
 - **Next Steps:** Add input/IQR guardrails in Topic 6 and complete full system evaluation in Topic 8[cite: 21, 22].
+
+## Topic 6 AI integration
+- **Model / configuration:** `Candidate_B_RandomForest` / `[isi konfigurasi terpilih, cth. v2_boundary_review]`
+- **Service:** [src/ai_service.py](src/ai_service.py)
+- **Report:** [Integration report](docs/week6_integration_report.md)
+- **Evidence:** [Configuration comparison](evaluation/week6_configuration_comparison.csv), [Security tests](evaluation/week6_security_tests.csv), [Integration results](evaluation/week6_integration_results.csv)
+- **Status & limitations:** `[isi status ujian sebenar dan had evaluasi mini]`
+- **Next milestone:** `[isi sasaran seterusnya ke arah AI Engineering Showcase]`

@@ -1,0 +1,28 @@
+{
+  "policy_id": "palmpopt-input-policy-v1",
+  "project": "PalmPOPT",
+  "task_type": "tabular_regression",
+  "target": "soil_moisture",
+  "features": ["temperature", "precipitation"],
+  "allowed_source": "prepared_timeseries.csv (audited non-IoT tabular input)",
+  "feature_rules": {
+    "temperature": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 15.0,
+      "max_allowed": 45.0,
+      "unit": "degC",
+      "note": "Adjust min/max to match validated domain range"
+    },
+    "precipitation": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 0.0,
+      "max_allowed": 300.0,
+      "unit": "mm",
+      "note": "Adjust max to match validated domain range"
+    }
+  },
+  "missing_or_extra_fields": "REFUSE before model invocation",
+  "refit_on_eval": false
+}
