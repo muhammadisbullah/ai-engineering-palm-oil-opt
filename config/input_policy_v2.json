@@ -1,0 +1,86 @@
+{
+  "policy_id": "palmpopt-input-policy-v2",
+  "project": "PalmPOPT",
+  "task_type": "tabular_regression",
+  "target": "soil_moisture",
+  "model_registry": {
+    "artifact_format": "joblib",
+    "ensemble_family": ["xgboost", "random_forest", "lightgbm", "catboost"],
+    "evaluation_gate": ["rmse", "mae", "r2"]
+  },
+  "features": [
+    "temperature",
+    "relative_humidity",
+    "rain",
+    "soil_temperature",
+    "soil_moisture_lag_1d",
+    "rain_rolling_3d",
+    "rain_rolling_7d"
+  ],
+  "allowed_source": "prepared_timeseries.csv (audited non-IoT tabular input)",
+  "feature_rules": {
+    "temperature": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 15.0,
+      "max_allowed": 45.0,
+      "unit": "degC",
+      "on_violation": "REVIEW"
+    },
+    "relative_humidity": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 20.0,
+      "max_allowed": 100.0,
+      "unit": "percent",
+      "on_violation": "REVIEW"
+    },
+    "rain": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 0.0,
+      "max_allowed": 150.0,
+      "unit": "mm",
+      "on_violation": "REVIEW"
+    },
+    "soil_temperature": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 15.0,
+      "max_allowed": 45.0,
+      "unit": "degC",
+      "on_violation": "REVIEW"
+    },
+    "soil_moisture_lag_1d": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 0.0,
+      "max_allowed": 100.0,
+      "unit": "percent",
+      "on_violation": "REVIEW"
+    },
+    "rain_rolling_3d": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 0.0,
+      "max_allowed": 400.0,
+      "unit": "mm",
+      "on_violation": "REVIEW"
+    },
+    "rain_rolling_7d": {
+      "type": ["int", "float"],
+      "finite_required": true,
+      "min_allowed": 0.0,
+      "max_allowed": 800.0,
+      "unit": "mm",
+      "on_violation": "REVIEW"
+    }
+  },
+  "schema_policy": {
+    "missing_or_extra_fields": "REFUSE before model invocation",
+    "non_finite_values": "REFUSE",
+    "out_of_range_values": "REVIEW",
+    "telemetry_anomaly_filter": "isolation_forest_precheck"
+  },
+  "refit_on_eval": false
+}

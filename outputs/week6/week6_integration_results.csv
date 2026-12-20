@@ -1,0 +1,6 @@
+step,status,rows_in,rows_out,notes
+policy_load,PASS,1,1,palmpopt-input-policy-v2
+security_suite,PASS,7,7,7/7 PASS (SEC-01..SEC-07)
+heldout_policy_audit,PARTIAL_SCHEMA_MISMATCH,365,364,ALLOW=364, REVIEW=0, REFUSE=1 (row 0 missing lag_1d; RH/soil_temp/rolling absent)
+model_inference,SKIPPED_NO_MODEL,365,0,no baseline/ensemble .joblib model supplied
+artifact_export,PASS,3,3,3 CSVs + SHA-256 manifest updated

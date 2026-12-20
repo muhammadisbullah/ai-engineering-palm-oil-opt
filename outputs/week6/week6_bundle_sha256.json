@@ -1,0 +1,9 @@
+{
+  "policy_file": "config\\input_policy_v2.json",
+  "policy_sha256": "5ddf8a3353287ffa0f87c5772622133e2033841f09ee79d423c3b4c2ba172c0a",
+  "artifacts_sha256": {
+    "week6_configuration_comparison.csv": "930330fad592af0ce950cbd213df323aa44e1a410f9f9cd3b0dad7c55aefbb2e",
+    "week6_integration_results.csv": "7645e2db1de21ad4d4f39e2f6049bc3433c34fb0e04ab3198a4c2196f87102f2",
+    "week6_security_tests.csv": "dc530ca63732a9a885570ed424faddfbece5396fbdd3806be052564787b03170"
+  }
+}
