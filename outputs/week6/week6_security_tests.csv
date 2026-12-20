@@ -1,0 +1,8 @@
+test_id,case_name,expected_decision,actual_decision,status,reasons
+SEC-01,valid_row,ALLOW,ALLOW,PASS,
+SEC-02,missing_feature,REFUSE,REFUSE,PASS,missing_fields=['rain']
+SEC-03,extra_field,REFUSE,REFUSE,PASS,extra_fields=['unexpected_sensor_xyz']
+SEC-04,nan_value,REFUSE,REFUSE,PASS,temperature:non_finite_or_invalid_type
+SEC-05,inf_value,REFUSE,REFUSE,PASS,rain_rolling_3d:non_finite_or_invalid_type
+SEC-06,out_of_range_rain,REVIEW,REVIEW,PASS,rain:260.0>max(150.0)
+SEC-07,invalid_type,REFUSE,REFUSE,PASS,soil_moisture_lag_1d:non_finite_or_invalid_type

@@ -3,7 +3,7 @@
   "project": "PalmPOPT",
   "task_type": "tabular_regression",
   "target": "soil_moisture",
-  "features": ["temperature", "precipitation"],
+  "features": ["temperature", "precipitation", "relative humidity", "soil_temperature"],
   "allowed_source": "prepared_timeseries.csv (audited non-IoT tabular input)",
   "feature_rules": {
     "temperature": {

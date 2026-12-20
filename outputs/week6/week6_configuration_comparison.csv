@@ -1,0 +1,3 @@
+config_id,features_count,matched_features,refit_on_eval,rmse,mae,r2,status,notes
+v1_baseline,4,2,False,0.026649,0.024986,,REFERENCE_MSDR,Topic 5 MSDR Candidate_B_RandomForest (10 held-out rows after 355 chrono train); CSV has temperature+precipitation (missing RH, soil_temp)
+v2_ensemble,7,2,False,,,AUDIT_ONLY_NO_MODEL,365 rows audited; precipitation mapped to rain; 5 v2 features (relative_humidity, soil_temperature, lag/rolling) not in CSV; no .joblib model provided
